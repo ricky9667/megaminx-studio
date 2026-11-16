@@ -1,6 +1,6 @@
 import { StrictMode, useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Check, ChevronDown, Download, Github, Moon, Pentagon, RotateCcw, Sun, Undo2 } from 'lucide-react'
+import { Check, ChevronDown, Download, Github, Moon, RotateCcw, Sun, Undo2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { backing, blankColors, exportPng, exportSvg, ids, neutral, paint, palette, restoreColors, stickers, storageKey, type Colors } from './editor'
 import './index.css'
@@ -78,7 +78,7 @@ function App() {
     <div className="app-shell min-h-screen bg-background text-foreground">
       <header className="flex min-h-20 flex-wrap items-center justify-between gap-3 border-b bg-surface px-5 py-4 sm:px-8">
         <div className="flex items-center gap-3">
-          <div className="flex size-10 items-center justify-center rounded-xl bg-primary text-white"><Pentagon size={23} strokeWidth={1.8}/></div>
+          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-10"/>
           <div><h1 className="text-lg font-semibold tracking-tight">Megaminx Studio</h1><p className="text-xs text-muted-foreground">SVG / PNG editor</p></div>
         </div>
         <div className="flex items-center gap-1 sm:gap-2">
