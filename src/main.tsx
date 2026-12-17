@@ -4,6 +4,7 @@ import { Check, ChevronDown, Download, Github, Moon, RotateCcw, Sun, Undo2 } fro
 import { Button } from '@/components/ui/button'
 import { backing, blankColors, exportPng, exportSvg, ids, neutral, paint, palette, restoreColors, stickers, storageKey, type Colors } from './editor'
 import './index.css'
+import { MovedDialog } from './moved-dialog'
 import { initialTheme } from './theme'
 
 function App() {
@@ -196,6 +197,7 @@ function App() {
           </div>
         </section>
       </main>
+      <MovedDialog/>
       <footer className="flex items-center justify-center gap-2 border-t bg-surface px-5 py-3 text-sm font-medium text-muted-foreground sm:px-8">
         <img src={`${import.meta.env.BASE_URL}assets/ricky-hu-logo.png`} alt="Ricky Hu Logo" className="h-6 w-auto opacity-70"/>
         <p><a href="https://ricky-hu.com" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">Ricky Hu</a> &copy; <span id="copyright-year">{new Date().getFullYear()}</span></p>

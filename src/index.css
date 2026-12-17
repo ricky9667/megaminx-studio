@@ -62,4 +62,7 @@
   .megaminx { height: 100%; max-height: 100%; }
 }
 @media (max-width: 1023px) { .canvas { flex: none; } .megaminx { max-height: 55svh; min-height: 280px; } }
+/* Keep scrolling inside the moved-site dialog from moving the page behind it. */
+.moved-dialog:modal { overscroll-behavior: contain; }
+.moved-dialog::backdrop { overflow: hidden; overscroll-behavior: contain; background: #0b0f1999; backdrop-filter: blur(2px); }
 @media (prefers-reduced-motion: reduce) { .sticker, .swatch { transition: none; } }
